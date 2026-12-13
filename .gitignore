@@ -1,9 +1,9 @@
 # Пароли для уровней Bandit
 # Создатели платформы OverTheWire просят не публиковать реквизиты для входа
-./Bandit/Пароли.md
+/Bandit/Пароли.md
 
 # Шаблоны для .md-файлов документации
-./Bandit/Шаблоны
+/Bandit/Шаблоны
 
 # Конфигурация Obsidian
-./.obsidian
+/Bandit/.obsidian
